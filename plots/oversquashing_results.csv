@@ -1,0 +1,17 @@
+Model,Depth,Test_Accuracy,Jacobian_Sensitivity
+GCN,2,0.72,1.10764369
+SkipGCN,2,0.75,2.04273573
+JumpKnowGCN,2,0.71,1.19860486
+GraphTransformer,2,1.0,0.871613808
+GCN,4,0.66,0.689404845
+SkipGCN,4,0.62,0.76399878
+JumpKnowGCN,4,0.62,0.562866827
+GraphTransformer,4,0.48,0.000185934569
+GCN,6,0.47,0.0
+SkipGCN,6,0.47,1.59256401e-08
+JumpKnowGCN,6,0.53,0.0
+GraphTransformer,6,0.47,2.88674493e-06
+GCN,8,0.46,0.0
+SkipGCN,8,0.54,0.0
+JumpKnowGCN,8,0.52,0.0
+GraphTransformer,8,0.44,2.11855578e-07
