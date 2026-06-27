@@ -76,7 +76,7 @@ def train_eval_tree_model(model_name, model_class, depth, train_loader, val_load
                 best_test_acc = test_acc
                 
     # Calculate Jacobian sensitivity on a subset of test samples
-    # We run on 50 unbatched graph samples from the test loader
+    # We run on 5 unbatched graph samples from the test loader
     jacobian_sensitivities = []
     # Grab first few unbatched test samples
     model.eval()
